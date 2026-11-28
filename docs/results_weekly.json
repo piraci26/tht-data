@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T18:23:28.111366+00:00",
+  "updated_at": "2026-11-28T23:50:43.257154+00:00",
   "timeframe": "weekly",
-  "scan_seconds": 7.02,
+  "scan_seconds": 9.46,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -1990,23 +1990,9 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-11-28T10:29:40.498731+00:00",
+    "compared_to": "2026-11-28T18:23:28.111366+00:00",
     "fvb_green_added": [],
-    "fvb_green_removed": [
-      {
-        "sym": "LBTYB",
-        "name": "Liberty Global Ltd. Common Shares",
-        "mcap": 4.06,
-        "price": 13.45,
-        "basis": 13.05,
-        "bxt_today": 35.22,
-        "ath": 58.31,
-        "pct_to_ath": 333.5,
-        "wk52_high": 29.01,
-        "wk52_low": 10.2,
-        "ath_30d": 0
-      }
-    ],
+    "fvb_green_removed": [],
     "fvb_red_added": [],
     "fvb_red_removed": [],
     "bxt_green_added": [],

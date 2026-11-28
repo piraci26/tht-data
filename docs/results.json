@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T18:23:08.196368+00:00",
+  "updated_at": "2026-11-28T23:50:23.088646+00:00",
   "timeframe": "daily",
-  "scan_seconds": 11.44,
+  "scan_seconds": 14.57,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -3875,7 +3875,7 @@
     {
       "sym": "PUK",
       "name": "Prudential Public Limited Company",
-      "mcap": 31.27,
+      "mcap": 31.25,
       "price": 25.69,
       "basis": 24.79,
       "bxt_today": 6.97,
@@ -9627,7 +9627,7 @@
     {
       "sym": "IBN",
       "name": "ICICI Bank Limited",
-      "mcap": 130.36,
+      "mcap": 130.38,
       "price": 36.29,
       "basis": 32.04,
       "bxt_today": -5.76,
@@ -9741,7 +9741,7 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-11-28T10:29:16.402036+00:00",
+    "compared_to": "2026-11-28T18:23:08.196368+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],

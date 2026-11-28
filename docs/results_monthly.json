@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T18:23:45.614453+00:00",
+  "updated_at": "2026-11-28T23:51:01.186274+00:00",
   "timeframe": "monthly",
-  "scan_seconds": 7.46,
+  "scan_seconds": 10.3,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -701,7 +701,7 @@
     {
       "sym": "ACM",
       "name": "AECOM",
-      "mcap": 10.73,
+      "mcap": 10.84,
       "price": 84.19,
       "basis": 95.37,
       "bxt_today": 12.7,
@@ -2772,7 +2772,7 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-11-28T10:30:01.110958+00:00",
+    "compared_to": "2026-11-28T18:23:45.614453+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
