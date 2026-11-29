@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T13:12:23.332949+00:00",
+  "updated_at": "2026-11-29T21:18:48.099482+00:00",
   "timeframe": "monthly",
-  "scan_seconds": 8.79,
+  "scan_seconds": 9.96,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -2152,7 +2152,7 @@
     {
       "sym": "NWSA",
       "name": "News Corporation",
-      "mcap": 14.11,
+      "mcap": 14.1,
       "price": 26.3,
       "basis": 27.33,
       "bxt_today": -7.29,
@@ -2772,7 +2772,7 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-11-29T04:01:07.281022+00:00",
+    "compared_to": "2026-11-29T13:12:23.332949+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
