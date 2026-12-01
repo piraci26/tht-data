@@ -1,26 +1,7 @@
 {
-  "updated_at": "2026-11-30T12:26:19.503350+00:00",
-  "count": 1,
-  "list": [
-    {
-      "sym": "MBLY",
-      "name": "Mobileye Global Inc.",
-      "mcap": 3.83,
-      "price": 4.48,
-      "ath": 48.11,
-      "atl": 4.36,
-      "pct_to_ath": 973.9,
-      "pct_to_atl": 2.8,
-      "wk52_high": 14.33,
-      "wk52_low": 4.36,
-      "ath_30d": 0,
-      "atl_30d": 10,
-      "last_high": 4.68,
-      "last_low": 4.36,
-      "made_ath_today": false,
-      "made_atl_today": true
-    }
-  ],
+  "updated_at": "2026-12-01T02:53:55.479362+00:00",
+  "count": 0,
+  "list": [],
   "accumulator": [
     {
       "sym": "BETA",
