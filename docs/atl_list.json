@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05T17:54:42.388216+00:00",
+  "updated_at": "2026-12-05T23:44:39.180098+00:00",
   "count": 6,
   "list": [
     {
       "sym": "SATS",
       "name": "EchoStar  Corporation",
-      "mcap": 21.15,
+      "mcap": 21.01,
       "price": 72.49,
       "ath": 97.0,
       "atl": 71.59,
@@ -23,7 +23,7 @@
     {
       "sym": "GLXY",
       "name": "Galaxy Digital Inc.",
-      "mcap": 4.02,
+      "mcap": 4.0,
       "price": 10.36,
       "ath": 45.92,
       "atl": 10.31,
