@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T04:18:49.565550+00:00",
+  "updated_at": "2026-12-06T13:44:00.669697+00:00",
   "timeframe": "daily",
-  "scan_seconds": 9.45,
+  "scan_seconds": 8.74,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -4451,25 +4451,11 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-05T23:43:09.453276+00:00",
+    "compared_to": "2026-12-06T04:18:49.565550+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
-    "fvb_red_removed": [
-      {
-        "sym": "SITM",
-        "name": "SiTime Corporation",
-        "mcap": 38.45,
-        "price": 424.31,
-        "basis": 442.34,
-        "bxt_today": 20.96,
-        "ath": 901.81,
-        "pct_to_ath": 112.5,
-        "wk52_high": 901.81,
-        "wk52_low": 305.21,
-        "ath_30d": 0
-      }
-    ],
+    "fvb_red_removed": [],
     "bxt_green_added": [],
     "bxt_green_removed": [],
     "bxt_red_added": [],
