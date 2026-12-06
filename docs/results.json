@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T23:43:09.453276+00:00",
+  "updated_at": "2026-12-06T04:18:49.565550+00:00",
   "timeframe": "daily",
-  "scan_seconds": 15.58,
+  "scan_seconds": 9.45,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -992,29 +992,6 @@
       "pct_to_atl": 552.8,
       "wk52_high": 380.78,
       "wk52_low": 228.63,
-      "ath_30d": 0,
-      "atl_30d": 0
-    },
-    {
-      "sym": "SITM",
-      "name": "SiTime Corporation",
-      "mcap": 38.45,
-      "price": 424.31,
-      "basis": 442.34,
-      "bxt_today": 20.96,
-      "bxt_yest": 36.91,
-      "fvb_g": false,
-      "fvb_r": true,
-      "bxt_g": false,
-      "bxt_r": false,
-      "fvb_streak": 3,
-      "bxt_streak": null,
-      "ath": 901.81,
-      "atl": 13.0,
-      "pct_to_ath": 112.5,
-      "pct_to_atl": 3163.9,
-      "wk52_high": 901.81,
-      "wk52_low": 305.21,
       "ath_30d": 0,
       "atl_30d": 0
     },
@@ -4474,11 +4451,25 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-05T17:53:41.539090+00:00",
+    "compared_to": "2026-12-05T23:43:09.453276+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
-    "fvb_red_removed": [],
+    "fvb_red_removed": [
+      {
+        "sym": "SITM",
+        "name": "SiTime Corporation",
+        "mcap": 38.45,
+        "price": 424.31,
+        "basis": 442.34,
+        "bxt_today": 20.96,
+        "ath": 901.81,
+        "pct_to_ath": 112.5,
+        "wk52_high": 901.81,
+        "wk52_low": 305.21,
+        "ath_30d": 0
+      }
+    ],
     "bxt_green_added": [],
     "bxt_green_removed": [],
     "bxt_red_added": [],
