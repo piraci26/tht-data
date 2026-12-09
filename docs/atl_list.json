@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:05:30.382480+00:00",
+  "updated_at": "2026-12-09T11:08:18.611297+00:00",
   "count": 8,
   "list": [
     {
@@ -12,11 +12,11 @@
       "pct_to_ath": 39.0,
       "pct_to_atl": 1.0,
       "wk52_high": 97.0,
-      "wk52_low": 69.06,
+      "wk52_low": 69.01,
       "ath_30d": 3,
       "atl_30d": 7,
-      "last_high": 73.01,
-      "last_low": 69.06,
+      "last_high": 73.02,
+      "last_low": 69.01,
       "made_ath_today": false,
       "made_atl_today": true
     },
@@ -69,7 +69,7 @@
       "wk52_low": 8.53,
       "ath_30d": 0,
       "atl_30d": 1,
-      "last_high": 8.78,
+      "last_high": 8.79,
       "last_low": 8.53,
       "made_ath_today": false,
       "made_atl_today": true
@@ -96,10 +96,10 @@
       "sym": "XE",
       "name": "X-Energy, Inc.",
       "mcap": 3.01,
-      "price": 7.49,
+      "price": 7.5,
       "ath": 37.1,
       "atl": 6.91,
-      "pct_to_ath": 395.0,
+      "pct_to_ath": 394.7,
       "pct_to_atl": 8.5,
       "wk52_high": 37.1,
       "wk52_low": 6.91,
@@ -1196,8 +1196,5 @@
       "first_seen_at": "2026-12-09T00:05:30.382480+00:00"
     }
   ],
-  "added_this_run": [
-    "LINE",
-    "OTF"
-  ]
+  "added_this_run": []
 }
