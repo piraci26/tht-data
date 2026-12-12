@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:53:37.060504+00:00",
+  "updated_at": "2026-12-12T15:13:43.505559+00:00",
   "count": 7,
   "list": [
     {
@@ -69,7 +69,7 @@
       "wk52_low": 24.25,
       "ath_30d": 0,
       "atl_30d": 2,
-      "last_high": 26.34,
+      "last_high": 26.36,
       "last_low": 24.25,
       "made_ath_today": false,
       "made_atl_today": true
@@ -118,7 +118,7 @@
       "ath": 45.92,
       "atl": 9.15,
       "pct_to_ath": 401.9,
-      "pct_to_atl": -0.1,
+      "pct_to_atl": 0.0,
       "wk52_high": 36.1,
       "wk52_low": 9.15,
       "ath_30d": 0,
@@ -1197,9 +1197,5 @@
       "first_seen_at": "2026-12-12T00:53:37.060504+00:00"
     }
   ],
-  "added_this_run": [
-    "BIRK",
-    "GLXY",
-    "PATH"
-  ]
+  "added_this_run": []
 }
