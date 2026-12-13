@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13T05:58:46.370607+00:00",
+  "updated_at": "2026-12-13T21:14:08.496651+00:00",
   "timeframe": "daily",
-  "scan_seconds": 10.04,
+  "scan_seconds": 13.51,
   "scanned_count": 1498,
   "fvb_green": [
     {
       "sym": "AVGO",
       "name": "Broadcom Inc.",
-      "mcap": 1661.51,
+      "mcap": 1674.59,
       "price": 350.8,
       "basis": 328.26,
       "bxt_today": 19.3,
@@ -30,7 +30,7 @@
     {
       "sym": "NFLX",
       "name": "Netflix, Inc.",
-      "mcap": 254.35,
+      "mcap": 254.14,
       "price": 61.89,
       "basis": 61.25,
       "bxt_today": 35.38,
@@ -53,7 +53,7 @@
     {
       "sym": "RACE",
       "name": "Ferrari N.V. Common Shares",
-      "mcap": 71.69,
+      "mcap": 71.6,
       "price": 409.04,
       "basis": 406.25,
       "bxt_today": 5.7,
@@ -76,7 +76,7 @@
     {
       "sym": "DAL",
       "name": "Delta Air Lines, Inc.",
-      "mcap": 56.23,
+      "mcap": 56.3,
       "price": 85.58,
       "basis": 84.37,
       "bxt_today": 10.38,
@@ -99,7 +99,7 @@
     {
       "sym": "UAL",
       "name": "United Airlines Holdings, Inc.",
-      "mcap": 36.56,
+      "mcap": 36.77,
       "price": 113.19,
       "basis": 108.39,
       "bxt_today": 16.4,
@@ -122,7 +122,7 @@
     {
       "sym": "MGA",
       "name": "Magna International, Inc.",
-      "mcap": 16.73,
+      "mcap": 16.76,
       "price": 64.88,
       "basis": 62.91,
       "bxt_today": 11.97,
@@ -145,7 +145,7 @@
     {
       "sym": "INVH",
       "name": "Invitation Homes Inc.",
-      "mcap": 15.75,
+      "mcap": 15.69,
       "price": 27.24,
       "basis": 27.11,
       "bxt_today": -27.89,
@@ -168,7 +168,7 @@
     {
       "sym": "RPM",
       "name": "RPM International Inc.",
-      "mcap": 13.56,
+      "mcap": 13.51,
       "price": 105.94,
       "basis": 104.97,
       "bxt_today": -26.93,
@@ -191,7 +191,7 @@
     {
       "sym": "SITM",
       "name": "SiTime Corporation",
-      "mcap": 13.26,
+      "mcap": 13.39,
       "price": 147.71,
       "basis": 143.91,
       "bxt_today": 9.97,
@@ -237,7 +237,7 @@
     {
       "sym": "GMED",
       "name": "Globus Medical, Inc.",
-      "mcap": 10.32,
+      "mcap": 10.35,
       "price": 78.14,
       "basis": 74.85,
       "bxt_today": 31.08,
@@ -283,7 +283,7 @@
     {
       "sym": "RMBS",
       "name": "Rambus Inc.",
-      "mcap": 8.85,
+      "mcap": 8.86,
       "price": 82.71,
       "basis": 79.84,
       "bxt_today": 29.19,
@@ -538,7 +538,7 @@
     {
       "sym": "COST",
       "name": "Costco Wholesale Corporation",
-      "mcap": 467.42,
+      "mcap": 465.49,
       "price": 1048.88,
       "basis": 1071.1,
       "bxt_today": -44.16,
@@ -561,7 +561,7 @@
     {
       "sym": "CRWD",
       "name": "CrowdStrike Holdings, Inc.",
-      "mcap": 238.11,
+      "mcap": 238.48,
       "price": 231.4,
       "basis": 237.15,
       "bxt_today": -12.36,
@@ -584,7 +584,7 @@
     {
       "sym": "GILD",
       "name": "Gilead Sciences, Inc.",
-      "mcap": 206.92,
+      "mcap": 206.18,
       "price": 166.23,
       "basis": 170.12,
       "bxt_today": -42.19,
@@ -607,7 +607,7 @@
     {
       "sym": "SCHW",
       "name": "Charles Schwab Corporation (The)",
-      "mcap": 156.2,
+      "mcap": 155.96,
       "price": 90.36,
       "basis": 91.88,
       "bxt_today": -10.68,
@@ -630,7 +630,7 @@
     {
       "sym": "MO",
       "name": "Altria Group, Inc.",
-      "mcap": 125.99,
+      "mcap": 125.44,
       "price": 75.41,
       "basis": 76.73,
       "bxt_today": -19.36,
@@ -653,7 +653,7 @@
     {
       "sym": "SO",
       "name": "Southern Company (The)",
-      "mcap": 108.04,
+      "mcap": 107.66,
       "price": 92.47,
       "basis": 93.88,
       "bxt_today": -37.81,
@@ -676,7 +676,7 @@
     {
       "sym": "ENB",
       "name": "Enbridge Inc",
-      "mcap": 104.27,
+      "mcap": 104.19,
       "price": 46.7,
       "basis": 47.83,
       "bxt_today": -18.54,
@@ -699,7 +699,7 @@
     {
       "sym": "DUK",
       "name": "Duke Energy Corporation (Holding Company)",
-      "mcap": 99.31,
+      "mcap": 98.91,
       "price": 126.85,
       "basis": 129.25,
       "bxt_today": -45.7,
@@ -722,7 +722,7 @@
     {
       "sym": "PWR",
       "name": "Quanta Services, Inc.",
-      "mcap": 89.76,
+      "mcap": 89.81,
       "price": 596.07,
       "basis": 605.11,
       "bxt_today": -21.67,
@@ -745,7 +745,7 @@
     {
       "sym": "WMB",
       "name": "Williams Companies, Inc. (The)",
-      "mcap": 86.03,
+      "mcap": 85.81,
       "price": 68.64,
       "basis": 69.58,
       "bxt_today": -12.65,
@@ -768,7 +768,7 @@
     {
       "sym": "SNPS",
       "name": "Synopsys, Inc.",
-      "mcap": 83.14,
+      "mcap": 82.88,
       "price": 435.0,
       "basis": 442.2,
       "bxt_today": 28.64,
@@ -791,7 +791,7 @@
     {
       "sym": "HLT",
       "name": "Hilton Worldwide Holdings Inc.",
-      "mcap": 81.4,
+      "mcap": 81.25,
       "price": 365.18,
       "basis": 367.57,
       "bxt_today": -29.0,
@@ -814,7 +814,7 @@
     {
       "sym": "EPD",
       "name": "Enterprise Products Partners L.P.",
-      "mcap": 77.69,
+      "mcap": 77.68,
       "price": 36.02,
       "basis": 37.01,
       "bxt_today": -16.97,
@@ -837,7 +837,7 @@
     {
       "sym": "CL",
       "name": "Colgate-Palmolive Company",
-      "mcap": 77.1,
+      "mcap": 76.83,
       "price": 96.65,
       "basis": 97.74,
       "bxt_today": -37.11,
@@ -860,7 +860,7 @@
     {
       "sym": "RSG",
       "name": "Republic Services, Inc.",
-      "mcap": 74.97,
+      "mcap": 74.88,
       "price": 245.81,
       "basis": 247.86,
       "bxt_today": -38.09,
@@ -883,7 +883,7 @@
     {
       "sym": "KMI",
       "name": "Kinder Morgan, Inc.",
-      "mcap": 69.35,
+      "mcap": 69.13,
       "price": 31.03,
       "basis": 32.13,
       "bxt_today": -25.68,
@@ -906,7 +906,7 @@
     {
       "sym": "TRGP",
       "name": "Targa Resources, Inc.",
-      "mcap": 62.46,
+      "mcap": 62.37,
       "price": 290.82,
       "basis": 294.4,
       "bxt_today": -13.18,
@@ -952,7 +952,7 @@
     {
       "sym": "OKE",
       "name": "ONEOK, Inc.",
-      "mcap": 55.13,
+      "mcap": 54.99,
       "price": 87.23,
       "basis": 89.75,
       "bxt_today": -8.34,
@@ -975,7 +975,7 @@
     {
       "sym": "HUM",
       "name": "Humana Inc.",
-      "mcap": 49.39,
+      "mcap": 49.82,
       "price": 414.77,
       "basis": 420.1,
       "bxt_today": -3.6,
@@ -998,7 +998,7 @@
     {
       "sym": "ROP",
       "name": "Roper Technologies, Inc.",
-      "mcap": 46.44,
+      "mcap": 46.3,
       "price": 467.47,
       "basis": 474.57,
       "bxt_today": -39.83,
@@ -1021,7 +1021,7 @@
     {
       "sym": "ED",
       "name": "Consolidated Edison, Inc.",
-      "mcap": 43.41,
+      "mcap": 43.27,
       "price": 116.56,
       "basis": 118.93,
       "bxt_today": -36.01,
@@ -1044,7 +1044,7 @@
     {
       "sym": "VST",
       "name": "Vistra Corp.",
-      "mcap": 42.77,
+      "mcap": 42.58,
       "price": 125.45,
       "basis": 130.12,
       "bxt_today": 1.73,
@@ -1067,7 +1067,7 @@
     {
       "sym": "WEC",
       "name": "WEC Energy Group, Inc.",
-      "mcap": 38.0,
+      "mcap": 37.85,
       "price": 115.05,
       "basis": 117.05,
       "bxt_today": -44.21,
@@ -1090,7 +1090,7 @@
     {
       "sym": "CCI",
       "name": "Crown Castle Inc.",
-      "mcap": 36.53,
+      "mcap": 36.43,
       "price": 85.61,
       "basis": 86.37,
       "bxt_today": 20.89,
@@ -1113,7 +1113,7 @@
     {
       "sym": "FTS",
       "name": "Fortis Inc. Common Shares",
-      "mcap": 30.41,
+      "mcap": 30.36,
       "price": 58.86,
       "basis": 59.26,
       "bxt_today": -24.72,
@@ -1136,7 +1136,7 @@
     {
       "sym": "CPAY",
       "name": "Corpay, Inc.",
-      "mcap": 27.96,
+      "mcap": 27.9,
       "price": 436.07,
       "basis": 443.77,
       "bxt_today": -37.54,
@@ -1159,7 +1159,7 @@
     {
       "sym": "CNP",
       "name": "CenterPoint Energy, Inc (Holding Co)",
-      "mcap": 26.38,
+      "mcap": 26.21,
       "price": 39.54,
       "basis": 40.95,
       "bxt_today": -22.79,
@@ -1182,7 +1182,7 @@
     {
       "sym": "ES",
       "name": "Eversource Energy (D/B/A)",
-      "mcap": 26.07,
+      "mcap": 26.01,
       "price": 69.04,
       "basis": 70.81,
       "bxt_today": -46.32,
@@ -1205,7 +1205,7 @@
     {
       "sym": "EIX",
       "name": "Edison International",
-      "mcap": 23.46,
+      "mcap": 23.33,
       "price": 60.62,
       "basis": 61.58,
       "bxt_today": -41.56,
@@ -1228,7 +1228,7 @@
     {
       "sym": "CMS",
       "name": "CMS Energy Corporation",
-      "mcap": 21.8,
+      "mcap": 21.7,
       "price": 69.19,
       "basis": 70.27,
       "bxt_today": -37.99,
@@ -1251,7 +1251,7 @@
     {
       "sym": "HST",
       "name": "Host Hotels & Resorts, Inc.",
-      "mcap": 17.21,
+      "mcap": 17.17,
       "price": 25.06,
       "basis": 25.36,
       "bxt_today": -18.89,
@@ -1274,7 +1274,7 @@
     {
       "sym": "GPC",
       "name": "Genuine Parts Company",
-      "mcap": 16.79,
+      "mcap": 16.81,
       "price": 121.91,
       "basis": 123.29,
       "bxt_today": -5.73,
@@ -1297,7 +1297,7 @@
     {
       "sym": "EXEL",
       "name": "Exelixis, Inc.",
-      "mcap": 16.51,
+      "mcap": 16.54,
       "price": 67.78,
       "basis": 68.56,
       "bxt_today": -13.25,
@@ -1320,7 +1320,7 @@
     {
       "sym": "SJM",
       "name": "The J.M. Smucker Company",
-      "mcap": 13.9,
+      "mcap": 13.93,
       "price": 130.23,
       "basis": 131.43,
       "bxt_today": -15.89,
@@ -1343,7 +1343,7 @@
     {
       "sym": "BTSG",
       "name": "BrightSpring Health Services, Inc.",
-      "mcap": 12.82,
+      "mcap": 13.17,
       "price": 66.18,
       "basis": 67.14,
       "bxt_today": -10.04,
@@ -1366,7 +1366,7 @@
     {
       "sym": "RDY",
       "name": "Dr. Reddy's Laboratories Ltd",
-      "mcap": 12.3,
+      "mcap": 12.26,
       "price": 14.71,
       "basis": 14.84,
       "bxt_today": -28.98,
@@ -1435,7 +1435,7 @@
     {
       "sym": "GME",
       "name": "GameStop Corporation",
-      "mcap": 10.62,
+      "mcap": 10.5,
       "price": 20.8,
       "basis": 25.28,
       "bxt_today": -46.05,
@@ -1458,7 +1458,7 @@
     {
       "sym": "OGE",
       "name": "OGE Energy Corp",
-      "mcap": 10.6,
+      "mcap": 10.25,
       "price": 49.58,
       "basis": 50.87,
       "bxt_today": -42.3,
@@ -1481,7 +1481,7 @@
     {
       "sym": "AM",
       "name": "Antero Midstream Corporation",
-      "mcap": 9.72,
+      "mcap": 9.48,
       "price": 20.07,
       "basis": 20.55,
       "bxt_today": -25.59,
@@ -2104,7 +2104,7 @@
     {
       "sym": "AVGO",
       "name": "Broadcom Inc.",
-      "mcap": 1661.51,
+      "mcap": 1674.59,
       "price": 350.8,
       "basis": 328.26,
       "bxt_today": 19.3,
@@ -2127,7 +2127,7 @@
     {
       "sym": "HWM",
       "name": "Howmet Aerospace Inc.",
-      "mcap": 92.66,
+      "mcap": 93.16,
       "price": 234.27,
       "basis": 216.91,
       "bxt_today": 7.19,
@@ -2150,7 +2150,7 @@
     {
       "sym": "GM",
       "name": "General Motors Company",
-      "mcap": 71.31,
+      "mcap": 70.97,
       "price": 84.13,
       "basis": 84.81,
       "bxt_today": 2.9,
@@ -2173,7 +2173,7 @@
     {
       "sym": "DAL",
       "name": "Delta Air Lines, Inc.",
-      "mcap": 56.23,
+      "mcap": 56.3,
       "price": 85.58,
       "basis": 84.37,
       "bxt_today": 10.38,
@@ -2196,7 +2196,7 @@
     {
       "sym": "HEI",
       "name": "Heico Corporation",
-      "mcap": 50.82,
+      "mcap": 50.86,
       "price": 363.94,
       "basis": 340.21,
       "bxt_today": 0.55,
@@ -2219,7 +2219,7 @@
     {
       "sym": "COHR",
       "name": "Coherent Corp.",
-      "mcap": 49.9,
+      "mcap": 50.39,
       "price": 255.83,
       "basis": 222.69,
       "bxt_today": 4.29,
@@ -2242,7 +2242,7 @@
     {
       "sym": "MLM",
       "name": "Martin Marietta Materials, Inc.",
-      "mcap": 40.0,
+      "mcap": 39.9,
       "price": 561.0,
       "basis": 531.28,
       "bxt_today": 6.93,
@@ -2265,7 +2265,7 @@
     {
       "sym": "STM",
       "name": "STMicroelectronics N.V.",
-      "mcap": 36.81,
+      "mcap": 36.84,
       "price": 41.29,
       "basis": 43.86,
       "bxt_today": 0.15,
@@ -2288,7 +2288,7 @@
     {
       "sym": "UAL",
       "name": "United Airlines Holdings, Inc.",
-      "mcap": 36.56,
+      "mcap": 36.77,
       "price": 113.19,
       "basis": 108.39,
       "bxt_today": 16.4,
@@ -2311,7 +2311,7 @@
     {
       "sym": "TER",
       "name": "Teradyne, Inc.",
-      "mcap": 35.08,
+      "mcap": 35.25,
       "price": 225.77,
       "basis": 244.03,
       "bxt_today": 4.89,
@@ -2334,7 +2334,7 @@
     {
       "sym": "WST",
       "name": "West Pharmaceutical Services, Inc.",
-      "mcap": 25.64,
+      "mcap": 25.53,
       "price": 366.52,
       "basis": 392.74,
       "bxt_today": 10.34,
@@ -2357,7 +2357,7 @@
     {
       "sym": "LVS",
       "name": "Las Vegas Sands Corp.",
-      "mcap": 23.77,
+      "mcap": 23.73,
       "price": 37.85,
       "basis": 38.55,
       "bxt_today": 7.82,
@@ -2380,7 +2380,7 @@
     {
       "sym": "WSM",
       "name": "Williams-Sonoma, Inc. (DE)",
-      "mcap": 21.34,
+      "mcap": 21.35,
       "price": 182.39,
       "basis": 229.96,
       "bxt_today": 1.91,
@@ -2403,7 +2403,7 @@
     {
       "sym": "MGA",
       "name": "Magna International, Inc.",
-      "mcap": 16.73,
+      "mcap": 16.76,
       "price": 64.88,
       "basis": 62.91,
       "bxt_today": 11.97,
@@ -2426,7 +2426,7 @@
     {
       "sym": "TSEM",
       "name": "Tower Semiconductor Ltd. Ordinary Shares",
-      "mcap": 14.59,
+      "mcap": 14.63,
       "price": 128.85,
       "basis": 143.25,
       "bxt_today": 6.86,
@@ -2449,7 +2449,7 @@
     {
       "sym": "SITM",
       "name": "SiTime Corporation",
-      "mcap": 13.26,
+      "mcap": 13.39,
       "price": 147.71,
       "basis": 143.91,
       "bxt_today": 9.97,
@@ -2516,32 +2516,9 @@
       "atl_30d": 0
     },
     {
-      "sym": "UHS",
-      "name": "Universal Health Services, Inc.",
-      "mcap": 10.94,
-      "price": 178.02,
-      "basis": 184.68,
-      "bxt_today": 0.97,
-      "bxt_yest": -6.51,
-      "fvb_g": false,
-      "fvb_r": false,
-      "bxt_g": true,
-      "bxt_r": false,
-      "fvb_streak": null,
-      "bxt_streak": 8,
-      "ath": 246.33,
-      "atl": 0.38,
-      "pct_to_ath": 38.4,
-      "pct_to_atl": 47372.0,
-      "wk52_high": 243.86,
-      "wk52_low": 140.08,
-      "ath_30d": 0,
-      "atl_30d": 0
-    },
-    {
       "sym": "NXT",
       "name": "Nextpower Inc.",
-      "mcap": 10.54,
+      "mcap": 10.55,
       "price": 70.07,
       "basis": 82.66,
       "bxt_today": 0.06,
@@ -2558,6 +2535,29 @@
       "pct_to_atl": 148.1,
       "wk52_high": 163.13,
       "wk52_low": 63.16,
+      "ath_30d": 0,
+      "atl_30d": 0
+    },
+    {
+      "sym": "UHS",
+      "name": "Universal Health Services, Inc.",
+      "mcap": 10.26,
+      "price": 178.02,
+      "basis": 184.68,
+      "bxt_today": 0.97,
+      "bxt_yest": -6.51,
+      "fvb_g": false,
+      "fvb_r": false,
+      "bxt_g": true,
+      "bxt_r": false,
+      "fvb_streak": null,
+      "bxt_streak": 8,
+      "ath": 246.33,
+      "atl": 0.38,
+      "pct_to_ath": 38.4,
+      "pct_to_atl": 47372.0,
+      "wk52_high": 243.86,
+      "wk52_low": 140.08,
       "ath_30d": 0,
       "atl_30d": 0
     },
@@ -2656,7 +2656,7 @@
     {
       "sym": "ZG",
       "name": "Zillow Group, Inc.",
-      "mcap": 6.89,
+      "mcap": 6.75,
       "price": 29.94,
       "basis": 30.34,
       "bxt_today": 1.03,
@@ -3095,7 +3095,7 @@
     {
       "sym": "V",
       "name": "Visa Inc.",
-      "mcap": 799.77,
+      "mcap": 800.53,
       "price": 429.4,
       "basis": 421.8,
       "bxt_today": -12.09,
@@ -3118,7 +3118,7 @@
     {
       "sym": "XOM",
       "name": "Exxon Mobil Corporation",
-      "mcap": 624.61,
+      "mcap": 622.24,
       "price": 152.54,
       "basis": 166.74,
       "bxt_today": -14.95,
@@ -3141,7 +3141,7 @@
     {
       "sym": "CVX",
       "name": "Chevron Corporation",
-      "mcap": 388.51,
+      "mcap": 387.27,
       "price": 198.47,
       "basis": 215.55,
       "bxt_today": -31.63,
@@ -3164,7 +3164,7 @@
     {
       "sym": "PANW",
       "name": "Palo Alto Networks, Inc.",
-      "mcap": 361.32,
+      "mcap": 361.09,
       "price": 439.82,
       "basis": 374.3,
       "bxt_today": -2.65,
@@ -3187,7 +3187,7 @@
     {
       "sym": "UNH",
       "name": "UnitedHealth Group Incorporated (DE)",
-      "mcap": 304.67,
+      "mcap": 306.16,
       "price": 341.69,
       "basis": 376.98,
       "bxt_today": -1.11,
@@ -3210,7 +3210,7 @@
     {
       "sym": "NVS",
       "name": "Novartis AG",
-      "mcap": 287.22,
+      "mcap": 286.52,
       "price": 151.71,
       "basis": 157.04,
       "bxt_today": -7.33,
@@ -3233,7 +3233,7 @@
     {
       "sym": "PM",
       "name": "Philip Morris International Inc",
-      "mcap": 281.1,
+      "mcap": 279.72,
       "price": 179.46,
       "basis": 193.68,
       "bxt_today": -9.14,
@@ -3256,7 +3256,7 @@
     {
       "sym": "SAP",
       "name": "SAP  SE ADS",
-      "mcap": 226.94,
+      "mcap": 226.72,
       "price": 196.43,
       "basis": 219.99,
       "bxt_today": -5.11,
@@ -3279,7 +3279,7 @@
     {
       "sym": "DELL",
       "name": "Dell Technologies Inc. Class C",
-      "mcap": 187.01,
+      "mcap": 187.56,
       "price": 300.8,
       "basis": 356.19,
       "bxt_today": -6.99,
@@ -3302,7 +3302,7 @@
     {
       "sym": "WELL",
       "name": "Welltower Inc.",
-      "mcap": 185.12,
+      "mcap": 184.37,
       "price": 251.32,
       "basis": 244.5,
       "bxt_today": -3.81,
@@ -3325,7 +3325,7 @@
     {
       "sym": "TTE",
       "name": "TotalEnergies SE Ordinary Shares",
-      "mcap": 179.23,
+      "mcap": 178.88,
       "price": 81.84,
       "basis": 88.71,
       "bxt_today": -27.05,
@@ -3348,7 +3348,7 @@
     {
       "sym": "SCHW",
       "name": "Charles Schwab Corporation (The)",
-      "mcap": 156.2,
+      "mcap": 155.96,
       "price": 90.36,
       "basis": 91.88,
       "bxt_today": -10.68,
@@ -3365,6 +3365,29 @@
       "pct_to_atl": 71500.6,
       "wk52_high": 114.53,
       "wk52_low": 83.96,
+      "ath_30d": 0,
+      "atl_30d": 0
+    },
+    {
+      "sym": "ACN",
+      "name": "Accenture plc Ordinary Shares (Ireland)",
+      "mcap": 141.14,
+      "price": 238.93,
+      "basis": 244.95,
+      "bxt_today": -6.68,
+      "bxt_yest": 2.17,
+      "fvb_g": false,
+      "fvb_r": false,
+      "bxt_g": false,
+      "bxt_r": true,
+      "fvb_streak": null,
+      "bxt_streak": 7,
+      "ath": 417.37,
+      "atl": 11.3,
+      "pct_to_ath": 74.7,
+      "pct_to_atl": 2014.4,
+      "wk52_high": 291.09,
+      "wk52_low": 118.15,
       "ath_30d": 0,
       "atl_30d": 0
     },
@@ -3392,32 +3415,9 @@
       "atl_30d": 0
     },
     {
-      "sym": "ACN",
-      "name": "Accenture plc Ordinary Shares (Ireland)",
-      "mcap": 140.73,
-      "price": 238.93,
-      "basis": 244.95,
-      "bxt_today": -6.68,
-      "bxt_yest": 2.17,
-      "fvb_g": false,
-      "fvb_r": false,
-      "bxt_g": false,
-      "bxt_r": true,
-      "fvb_streak": null,
-      "bxt_streak": 7,
-      "ath": 417.37,
-      "atl": 11.3,
-      "pct_to_ath": 74.7,
-      "pct_to_atl": 2014.4,
-      "wk52_high": 291.09,
-      "wk52_low": 118.15,
-      "ath_30d": 0,
-      "atl_30d": 0
-    },
-    {
       "sym": "SPOT",
       "name": "Spotify Technology S.A. Ordinary Shares",
-      "mcap": 130.14,
+      "mcap": 130.29,
       "price": 633.95,
       "basis": 606.65,
       "bxt_today": -11.81,
@@ -3440,7 +3440,7 @@
     {
       "sym": "MO",
       "name": "Altria Group, Inc.",
-      "mcap": 125.99,
+      "mcap": 125.44,
       "price": 75.41,
       "basis": 76.73,
       "bxt_today": -19.36,
@@ -3463,7 +3463,7 @@
     {
       "sym": "BP",
       "name": "BP p.l.c.",
-      "mcap": 107.72,
+      "mcap": 107.61,
       "price": 41.78,
       "basis": 45.2,
       "bxt_today": -11.35,
@@ -3486,7 +3486,7 @@
     {
       "sym": "ENB",
       "name": "Enbridge Inc",
-      "mcap": 104.27,
+      "mcap": 104.19,
       "price": 46.7,
       "basis": 47.83,
       "bxt_today": -18.54,
@@ -3509,7 +3509,7 @@
     {
       "sym": "CVS",
       "name": "CVS Health Corporation",
-      "mcap": 102.74,
+      "mcap": 102.56,
       "price": 80.16,
       "basis": 85.07,
       "bxt_today": -10.26,
@@ -3532,7 +3532,7 @@
     {
       "sym": "ICE",
       "name": "Intercontinental Exchange Inc.",
-      "mcap": 100.77,
+      "mcap": 100.62,
       "price": 180.04,
       "basis": 174.34,
       "bxt_today": -2.3,
@@ -3553,32 +3553,9 @@
       "atl_30d": 0
     },
     {
-      "sym": "SNOW",
-      "name": "Snowflake Inc.",
-      "mcap": 94.82,
-      "price": 265.0,
-      "basis": 290.14,
-      "bxt_today": -14.7,
-      "bxt_yest": 5.63,
-      "fvb_g": false,
-      "fvb_r": false,
-      "bxt_g": false,
-      "bxt_r": true,
-      "fvb_streak": null,
-      "bxt_streak": 11,
-      "ath": 429.0,
-      "atl": 107.13,
-      "pct_to_ath": 61.9,
-      "pct_to_atl": 147.4,
-      "wk52_high": 384.56,
-      "wk52_low": 118.3,
-      "ath_30d": 0,
-      "atl_30d": 0
-    },
-    {
       "sym": "MPC",
       "name": "Marathon Petroleum Corporation",
-      "mcap": 94.25,
+      "mcap": 94.68,
       "price": 347.71,
       "basis": 388.4,
       "bxt_today": -8.64,
@@ -3599,9 +3576,32 @@
       "atl_30d": 0
     },
     {
+      "sym": "SNOW",
+      "name": "Snowflake Inc.",
+      "mcap": 94.39,
+      "price": 265.0,
+      "basis": 290.14,
+      "bxt_today": -14.7,
+      "bxt_yest": 5.63,
+      "fvb_g": false,
+      "fvb_r": false,
+      "bxt_g": false,
+      "bxt_r": true,
+      "fvb_streak": null,
+      "bxt_streak": 11,
+      "ath": 429.0,
+      "atl": 107.13,
+      "pct_to_ath": 61.9,
+      "pct_to_atl": 147.4,
+      "wk52_high": 384.56,
+      "wk52_low": 118.3,
+      "ath_30d": 0,
+      "atl_30d": 0
+    },
+    {
       "sym": "VLO",
       "name": "Valero Energy Corporation",
-      "mcap": 92.69,
+      "mcap": 92.72,
       "price": 332.46,
       "basis": 356.98,
       "bxt_today": -0.1,
@@ -3624,7 +3624,7 @@
     {
       "sym": "CM",
       "name": "Canadian Imperial Bank of Commerce",
-      "mcap": 92.55,
+      "mcap": 92.71,
       "price": 103.22,
       "basis": 111.21,
       "bxt_today": -5.13,
@@ -3647,7 +3647,7 @@
     {
       "sym": "PSX",
       "name": "Phillips 66",
-      "mcap": 91.83,
+      "mcap": 92.22,
       "price": 236.42,
       "basis": 254.16,
       "bxt_today": -9.08,
@@ -3670,7 +3670,7 @@
     {
       "sym": "CNQ",
       "name": "Canadian Natural Resources Limited",
-      "mcap": 90.29,
+      "mcap": 90.07,
       "price": 44.26,
       "basis": 48.6,
       "bxt_today": -7.92,
@@ -3693,7 +3693,7 @@
     {
       "sym": "EQNR",
       "name": "Equinor ASA",
-      "mcap": 86.86,
+      "mcap": 86.7,
       "price": 36.69,
       "basis": 41.59,
       "bxt_today": -15.7,
@@ -3716,7 +3716,7 @@
     {
       "sym": "WMB",
       "name": "Williams Companies, Inc. (The)",
-      "mcap": 86.03,
+      "mcap": 85.81,
       "price": 68.64,
       "basis": 69.58,
       "bxt_today": -12.65,
@@ -3739,7 +3739,7 @@
     {
       "sym": "MNST",
       "name": "Monster Beverage Corporation",
-      "mcap": 83.82,
+      "mcap": 83.66,
       "price": 42.74,
       "basis": 44.89,
       "bxt_today": -4.36,
@@ -3762,7 +3762,7 @@
     {
       "sym": "ING",
       "name": "ING Group, N.V.",
-      "mcap": 80.96,
+      "mcap": 80.88,
       "price": 28.63,
       "basis": 31.26,
       "bxt_today": -11.96,
@@ -3785,7 +3785,7 @@
     {
       "sym": "ELV",
       "name": "Elevance Health, Inc.",
-      "mcap": 79.95,
+      "mcap": 79.87,
       "price": 369.68,
       "basis": 406.86,
       "bxt_today": -7.72,
@@ -3808,7 +3808,7 @@
     {
       "sym": "NOW",
       "name": "ServiceNow, Inc.",
-      "mcap": 78.82,
+      "mcap": 78.41,
       "price": 75.55,
       "basis": 98.72,
       "bxt_today": -10.87,
@@ -3831,7 +3831,7 @@
     {
       "sym": "EPD",
       "name": "Enterprise Products Partners L.P.",
-      "mcap": 77.69,
+      "mcap": 77.68,
       "price": 36.02,
       "basis": 37.01,
       "bxt_today": -16.97,
@@ -3854,7 +3854,7 @@
     {
       "sym": "SU",
       "name": "Suncor Energy  Inc.",
-      "mcap": 73.96,
+      "mcap": 73.87,
       "price": 64.17,
       "basis": 69.11,
       "bxt_today": -1.44,
@@ -3877,7 +3877,7 @@
     {
       "sym": "E",
       "name": "ENI S.p.A.",
-      "mcap": 71.85,
+      "mcap": 71.78,
       "price": 50.55,
       "basis": 55.46,
       "bxt_today": -22.66,
@@ -3900,7 +3900,7 @@
     {
       "sym": "CI",
       "name": "The Cigna Group",
-      "mcap": 68.46,
+      "mcap": 68.23,
       "price": 258.95,
       "basis": 284.93,
       "bxt_today": -11.08,
@@ -3923,7 +3923,7 @@
     {
       "sym": "BCS",
       "name": "Barclays PLC",
-      "mcap": 68.21,
+      "mcap": 68.22,
       "price": 20.62,
       "basis": 22.08,
       "bxt_today": -13.31,
@@ -3946,7 +3946,7 @@
     {
       "sym": "TRP",
       "name": "TC Energy Corporation",
-      "mcap": 66.95,
+      "mcap": 66.83,
       "price": 64.15,
       "basis": 64.18,
       "bxt_today": -20.37,
@@ -3969,7 +3969,7 @@
     {
       "sym": "TRGP",
       "name": "Targa Resources, Inc.",
-      "mcap": 62.46,
+      "mcap": 62.37,
       "price": 290.82,
       "basis": 294.4,
       "bxt_today": -13.18,
@@ -4015,7 +4015,7 @@
     {
       "sym": "WPM",
       "name": "Wheaton Precious Metals Corp Common Shares (Canada)",
-      "mcap": 60.68,
+      "mcap": 60.62,
       "price": 133.46,
       "basis": 128.63,
       "bxt_today": -0.36,
@@ -4038,7 +4038,7 @@
     {
       "sym": "CMI",
       "name": "Cummins Inc.",
-      "mcap": 58.5,
+      "mcap": 58.3,
       "price": 425.55,
       "basis": 454.76,
       "bxt_today": -0.98,
@@ -4084,7 +4084,7 @@
     {
       "sym": "B",
       "name": "Barrick Mining Corporation Common Shares",
-      "mcap": 57.37,
+      "mcap": 57.41,
       "price": 35.25,
       "basis": 37.05,
       "bxt_today": -2.64,
@@ -4107,7 +4107,7 @@
     {
       "sym": "HPE",
       "name": "Hewlett Packard Enterprise Company",
-      "mcap": 55.52,
+      "mcap": 55.46,
       "price": 42.14,
       "basis": 47.92,
       "bxt_today": -2.12,
@@ -4130,7 +4130,7 @@
     {
       "sym": "OKE",
       "name": "ONEOK, Inc.",
-      "mcap": 55.13,
+      "mcap": 54.99,
       "price": 87.23,
       "basis": 89.75,
       "bxt_today": -8.34,
@@ -4153,7 +4153,7 @@
     {
       "sym": "IMO",
       "name": "Imperial Oil Limited",
-      "mcap": 53.96,
+      "mcap": 53.81,
       "price": 114.0,
       "basis": 124.34,
       "bxt_today": -16.92,
@@ -4176,7 +4176,7 @@
     {
       "sym": "SRE",
       "name": "DBA Sempra",
-      "mcap": 50.26,
+      "mcap": 50.14,
       "price": 76.66,
       "basis": 80.49,
       "bxt_today": -19.68,
@@ -4199,7 +4199,7 @@
     {
       "sym": "HUM",
       "name": "Humana Inc.",
-      "mcap": 49.39,
+      "mcap": 49.82,
       "price": 414.77,
       "basis": 420.1,
       "bxt_today": -3.6,
@@ -4222,7 +4222,7 @@
     {
       "sym": "FANG",
       "name": "Diamondback Energy, Inc.",
-      "mcap": 47.6,
+      "mcap": 47.47,
       "price": 170.04,
       "basis": 184.73,
       "bxt_today": -22.92,
@@ -4245,7 +4245,7 @@
     {
       "sym": "CVE",
       "name": "Cenovus Energy Inc",
-      "mcap": 47.24,
+      "mcap": 47.12,
       "price": 25.62,
       "basis": 28.58,
       "bxt_today": -20.67,
@@ -4268,7 +4268,7 @@
     {
       "sym": "DVN",
       "name": "Devon Energy Corporation",
-      "mcap": 46.75,
+      "mcap": 46.63,
       "price": 40.91,
       "basis": 44.7,
       "bxt_today": -14.27,
@@ -4291,7 +4291,7 @@
     {
       "sym": "BKR",
       "name": "Baker Hughes Company",
-      "mcap": 46.03,
+      "mcap": 46.07,
       "price": 46.39,
       "basis": 49.2,
       "bxt_today": -7.91,
@@ -4314,7 +4314,7 @@
     {
       "sym": "TRI",
       "name": "Thomson Reuters Corporation Common Shares",
-      "mcap": 45.56,
+      "mcap": 45.51,
       "price": 105.0,
       "basis": 110.09,
       "bxt_today": -12.14,
@@ -4337,7 +4337,7 @@
     {
       "sym": "MT",
       "name": "Arcelor Mittal NY Registry Shares NEW",
-      "mcap": 44.34,
+      "mcap": 44.37,
       "price": 59.01,
       "basis": 61.02,
       "bxt_today": -7.46,
@@ -4360,7 +4360,7 @@
     {
       "sym": "IQV",
       "name": "IQVIA Holdings, Inc.",
-      "mcap": 42.08,
+      "mcap": 42.15,
       "price": 255.74,
       "basis": 262.84,
       "bxt_today": -1.68,
@@ -4383,7 +4383,7 @@
     {
       "sym": "CBOE",
       "name": "Cboe Global Markets, Inc.",
-      "mcap": 38.86,
+      "mcap": 39.07,
       "price": 374.47,
       "basis": 358.96,
       "bxt_today": -7.1,
@@ -4406,7 +4406,7 @@
     {
       "sym": "KB",
       "name": "KB Financial Group Inc",
-      "mcap": 37.62,
+      "mcap": 37.46,
       "price": 107.92,
       "basis": 113.36,
       "bxt_today": -12.04,
@@ -4429,7 +4429,7 @@
     {
       "sym": "P",
       "name": "Everpure, Inc. common stock",
-      "mcap": 34.94,
+      "mcap": 35.21,
       "price": 105.23,
       "basis": 109.85,
       "bxt_today": -0.95,
@@ -4452,7 +4452,7 @@
     {
       "sym": "EQT",
       "name": "EQT Corporation",
-      "mcap": 30.84,
+      "mcap": 30.8,
       "price": 49.23,
       "basis": 51.84,
       "bxt_today": -13.59,
@@ -4475,7 +4475,7 @@
     {
       "sym": "TEAM",
       "name": "Atlassian Corporation",
-      "mcap": 30.74,
+      "mcap": 30.78,
       "price": 122.23,
       "basis": 156.28,
       "bxt_today": -11.77,
@@ -4498,7 +4498,7 @@
     {
       "sym": "ILMN",
       "name": "Illumina, Inc.",
-      "mcap": 30.03,
+      "mcap": 30.04,
       "price": 198.65,
       "basis": 218.58,
       "bxt_today": -7.34,
@@ -4521,7 +4521,7 @@
     {
       "sym": "PBA",
       "name": "Pembina Pipeline Corp. Ordinary Shares (Canada)",
-      "mcap": 28.92,
+      "mcap": 28.89,
       "price": 49.68,
       "basis": 49.98,
       "bxt_today": -17.19,
@@ -4544,7 +4544,7 @@
     {
       "sym": "FWONK",
       "name": "Liberty Media Corporation Series C Liberty Formula One",
-      "mcap": 28.65,
+      "mcap": 28.62,
       "price": 112.41,
       "basis": 105.15,
       "bxt_today": -2.68,
@@ -4567,7 +4567,7 @@
     {
       "sym": "CNP",
       "name": "CenterPoint Energy, Inc (Holding Co)",
-      "mcap": 26.38,
+      "mcap": 26.21,
       "price": 39.54,
       "basis": 40.95,
       "bxt_today": -22.79,
@@ -4590,7 +4590,7 @@
     {
       "sym": "ZM",
       "name": "Zoom Communications, Inc.",
-      "mcap": 25.24,
+      "mcap": 25.26,
       "price": 87.23,
       "basis": 91.72,
       "bxt_today": -5.72,
@@ -4613,7 +4613,7 @@
     {
       "sym": "IOT",
       "name": "Samsara Inc.",
-      "mcap": 24.05,
+      "mcap": 24.0,
       "price": 40.85,
       "basis": 41.05,
       "bxt_today": -4.83,
@@ -4636,7 +4636,7 @@
     {
       "sym": "FTI",
       "name": "TechnipFMC plc Ordinary Share",
-      "mcap": 22.65,
+      "mcap": 22.55,
       "price": 58.0,
       "basis": 63.46,
       "bxt_today": -10.31,
@@ -4659,7 +4659,7 @@
     {
       "sym": "NRG",
       "name": "NRG Energy, Inc.",
-      "mcap": 20.35,
+      "mcap": 20.32,
       "price": 96.77,
       "basis": 95.35,
       "bxt_today": -9.79,
@@ -4682,7 +4682,7 @@
     {
       "sym": "SMMT",
       "name": "Summit Therapeutics Inc.",
-      "mcap": 19.1,
+      "mcap": 19.16,
       "price": 23.96,
       "basis": 17.33,
       "bxt_today": -6.01,
@@ -4705,7 +4705,7 @@
     {
       "sym": "GEN",
       "name": "Gen Digital Inc.",
-      "mcap": 18.75,
+      "mcap": 18.58,
       "price": 31.32,
       "basis": 30.07,
       "bxt_today": -14.2,
@@ -4728,7 +4728,7 @@
     {
       "sym": "H",
       "name": "Hyatt Hotels Corporation",
-      "mcap": 17.97,
+      "mcap": 17.91,
       "price": 191.77,
       "basis": 187.35,
       "bxt_today": -8.16,
@@ -4797,7 +4797,7 @@
     {
       "sym": "SNX",
       "name": "TD SYNNEX Corporation",
-      "mcap": 17.44,
+      "mcap": 17.5,
       "price": 219.36,
       "basis": 232.73,
       "bxt_today": -15.34,
@@ -4820,7 +4820,7 @@
     {
       "sym": "GIB",
       "name": "CGI Inc.",
-      "mcap": 17.25,
+      "mcap": 17.24,
       "price": 84.45,
       "basis": 82.34,
       "bxt_today": -7.42,
@@ -4843,7 +4843,7 @@
     {
       "sym": "GPC",
       "name": "Genuine Parts Company",
-      "mcap": 16.79,
+      "mcap": 16.81,
       "price": 121.91,
       "basis": 123.29,
       "bxt_today": -5.73,
@@ -4866,7 +4866,7 @@
     {
       "sym": "EXEL",
       "name": "Exelixis, Inc.",
-      "mcap": 16.51,
+      "mcap": 16.54,
       "price": 67.78,
       "basis": 68.56,
       "bxt_today": -13.25,
@@ -4889,7 +4889,7 @@
     {
       "sym": "LAMR",
       "name": "Lamar Advertising Company",
-      "mcap": 15.68,
+      "mcap": 15.59,
       "price": 153.47,
       "basis": 157.1,
       "bxt_today": -12.31,
@@ -4912,7 +4912,7 @@
     {
       "sym": "DOCU",
       "name": "DocuSign, Inc.",
-      "mcap": 15.05,
+      "mcap": 15.18,
       "price": 81.94,
       "basis": 80.52,
       "bxt_today": -3.26,
@@ -4935,7 +4935,7 @@
     {
       "sym": "OHI",
       "name": "Omega Healthcare Investors, Inc.",
-      "mcap": 14.58,
+      "mcap": 14.51,
       "price": 47.68,
       "basis": 47.32,
       "bxt_today": -0.96,
@@ -4981,7 +4981,7 @@
     {
       "sym": "SMCI",
       "name": "Super Micro Computer, Inc.",
-      "mcap": 14.38,
+      "mcap": 14.23,
       "price": 21.58,
       "basis": 26.74,
       "bxt_today": -3.53,
@@ -5004,7 +5004,7 @@
     {
       "sym": "DINO",
       "name": "HF Sinclair Corporation",
-      "mcap": 13.9,
+      "mcap": 13.88,
       "price": 82.0,
       "basis": 97.1,
       "bxt_today": -5.95,
@@ -5027,7 +5027,7 @@
     {
       "sym": "WTRG",
       "name": "Essential Utilities, Inc.",
-      "mcap": 13.65,
+      "mcap": 13.63,
       "price": 47.58,
       "basis": 45.37,
       "bxt_today": -3.43,
@@ -5050,7 +5050,7 @@
     {
       "sym": "DT",
       "name": "Dynatrace, Inc.",
-      "mcap": 13.24,
+      "mcap": 13.18,
       "price": 45.93,
       "basis": 48.43,
       "bxt_today": -8.44,
@@ -5073,7 +5073,7 @@
     {
       "sym": "BTSG",
       "name": "BrightSpring Health Services, Inc.",
-      "mcap": 12.82,
+      "mcap": 13.17,
       "price": 66.18,
       "basis": 67.14,
       "bxt_today": -10.04,
@@ -5094,32 +5094,9 @@
       "atl_30d": 0
     },
     {
-      "sym": "TRMB",
-      "name": "Trimble Inc.",
-      "mcap": 12.16,
-      "price": 52.9,
-      "basis": 56.32,
-      "bxt_today": -10.54,
-      "bxt_yest": 1.6,
-      "fvb_g": false,
-      "fvb_r": false,
-      "bxt_g": false,
-      "bxt_r": true,
-      "fvb_streak": null,
-      "bxt_streak": 12,
-      "ath": 96.49,
-      "atl": 0.96,
-      "pct_to_ath": 82.4,
-      "pct_to_atl": 5420.0,
-      "wk52_high": 83.65,
-      "wk52_low": 47.92,
-      "ath_30d": 0,
-      "atl_30d": 0
-    },
-    {
       "sym": "HII",
       "name": "Huntington Ingalls Industries, Inc.",
-      "mcap": 12.11,
+      "mcap": 12.16,
       "price": 308.67,
       "basis": 302.07,
       "bxt_today": -2.4,
@@ -5140,9 +5117,32 @@
       "atl_30d": 0
     },
     {
+      "sym": "TRMB",
+      "name": "Trimble Inc.",
+      "mcap": 12.13,
+      "price": 52.9,
+      "basis": 56.32,
+      "bxt_today": -10.54,
+      "bxt_yest": 1.6,
+      "fvb_g": false,
+      "fvb_r": false,
+      "bxt_g": false,
+      "bxt_r": true,
+      "fvb_streak": null,
+      "bxt_streak": 12,
+      "ath": 96.49,
+      "atl": 0.96,
+      "pct_to_ath": 82.4,
+      "pct_to_atl": 5420.0,
+      "wk52_high": 83.65,
+      "wk52_low": 47.92,
+      "ath_30d": 0,
+      "atl_30d": 0
+    },
+    {
       "sym": "DTM",
       "name": "DT Midstream, Inc.",
-      "mcap": 11.65,
+      "mcap": 11.64,
       "price": 114.08,
       "basis": 119.37,
       "bxt_today": -20.3,
@@ -5255,32 +5255,9 @@
       "atl_30d": 0
     },
     {
-      "sym": "DOCN",
-      "name": "DigitalOcean Holdings, Inc.",
-      "mcap": 9.37,
-      "price": 74.01,
-      "basis": 82.17,
-      "bxt_today": -0.55,
-      "bxt_yest": 12.03,
-      "fvb_g": false,
-      "fvb_r": false,
-      "bxt_g": false,
-      "bxt_r": true,
-      "fvb_streak": null,
-      "bxt_streak": 13,
-      "ath": 187.5,
-      "atl": 19.39,
-      "pct_to_ath": 153.3,
-      "pct_to_atl": 281.7,
-      "wk52_high": 187.5,
-      "wk52_low": 43.81,
-      "ath_30d": 0,
-      "atl_30d": 0
-    },
-    {
       "sym": "MUSA",
       "name": "Murphy USA Inc.",
-      "mcap": 9.06,
+      "mcap": 8.84,
       "price": 488.47,
       "basis": 513.92,
       "bxt_today": -13.31,
@@ -5320,6 +5297,29 @@
       "pct_to_atl": 1441.6,
       "wk52_high": 34.24,
       "wk52_low": 22.76,
+      "ath_30d": 0,
+      "atl_30d": 0
+    },
+    {
+      "sym": "DOCN",
+      "name": "DigitalOcean Holdings, Inc.",
+      "mcap": 8.73,
+      "price": 74.01,
+      "basis": 82.17,
+      "bxt_today": -0.55,
+      "bxt_yest": 12.03,
+      "fvb_g": false,
+      "fvb_r": false,
+      "bxt_g": false,
+      "bxt_r": true,
+      "fvb_streak": null,
+      "bxt_streak": 13,
+      "ath": 187.5,
+      "atl": 19.39,
+      "pct_to_ath": 153.3,
+      "pct_to_atl": 281.7,
+      "wk52_high": 187.5,
+      "wk52_low": 43.81,
       "ath_30d": 0,
       "atl_30d": 0
     },
@@ -5395,7 +5395,7 @@
     {
       "sym": "DKNG",
       "name": "DraftKings Inc.",
-      "mcap": 8.25,
+      "mcap": 8.24,
       "price": 16.54,
       "basis": 18.63,
       "bxt_today": -4.24,
@@ -5418,7 +5418,7 @@
     {
       "sym": "AXSM",
       "name": "Axsome Therapeutics, Inc.",
-      "mcap": 7.92,
+      "mcap": 7.74,
       "price": 147.12,
       "basis": 142.36,
       "bxt_today": -4.78,
@@ -5441,7 +5441,7 @@
     {
       "sym": "VNOM",
       "name": "Viper Energy, Inc.",
-      "mcap": 7.57,
+      "mcap": 7.54,
       "price": 38.93,
       "basis": 42.18,
       "bxt_today": -26.85,
@@ -5462,32 +5462,9 @@
       "atl_30d": 0
     },
     {
-      "sym": "DAR",
-      "name": "Darling Ingredients Inc.",
-      "mcap": 7.52,
-      "price": 47.06,
-      "basis": 51.7,
-      "bxt_today": -9.42,
-      "bxt_yest": 4.28,
-      "fvb_g": false,
-      "fvb_r": false,
-      "bxt_g": false,
-      "bxt_r": true,
-      "fvb_streak": null,
-      "bxt_streak": 8,
-      "ath": 87.59,
-      "atl": 0.25,
-      "pct_to_ath": 86.1,
-      "pct_to_atl": 18724.0,
-      "wk52_high": 69.98,
-      "wk52_low": 34.01,
-      "ath_30d": 0,
-      "atl_30d": 0
-    },
-    {
       "sym": "ASTS",
       "name": "AST SpaceMobile, Inc.",
-      "mcap": 7.41,
+      "mcap": 7.44,
       "price": 23.91,
       "basis": 31.19,
       "bxt_today": -5.12,
@@ -5527,6 +5504,29 @@
       "pct_to_atl": 61.0,
       "wk52_high": 39.02,
       "wk52_low": 25.99,
+      "ath_30d": 0,
+      "atl_30d": 0
+    },
+    {
+      "sym": "DAR",
+      "name": "Darling Ingredients Inc.",
+      "mcap": 7.29,
+      "price": 47.06,
+      "basis": 51.7,
+      "bxt_today": -9.42,
+      "bxt_yest": 4.28,
+      "fvb_g": false,
+      "fvb_r": false,
+      "bxt_g": false,
+      "bxt_r": true,
+      "fvb_streak": null,
+      "bxt_streak": 8,
+      "ath": 87.59,
+      "atl": 0.25,
+      "pct_to_ath": 86.1,
+      "pct_to_atl": 18724.0,
+      "wk52_high": 69.98,
+      "wk52_low": 34.01,
       "ath_30d": 0,
       "atl_30d": 0
     },
@@ -6453,7 +6453,7 @@
     {
       "sym": "RGC",
       "name": "Regencell Bioscience Holdings Limited Ordinary Shares",
-      "mcap": 2.23,
+      "mcap": 2.2,
       "price": 4.44,
       "basis": 5.31,
       "bxt_today": -2.97,
@@ -6613,7 +6613,7 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-12T15:12:19.907516+00:00",
+    "compared_to": "2026-12-13T05:58:46.370607+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
