@@ -8810,3 +8810,7 @@
 {"ts":"2026-12-16T02:54:13.110477+00:00","tf":"weekly","scanned":1498,"fvb_g":3,"fvb_r":53,"bxt_g":34,"bxt_r":121,"events":411}
 {"ts":"2026-12-16T02:54:48.923127+00:00","tf":"monthly","scanned":1499,"fvb_g":2,"fvb_r":22,"bxt_g":26,"bxt_r":110,"events":137}
 {"ts":"2026-12-16T02:55:42.015085+00:00","tf":"ath_atl","ath":5,"atl":13,"ath_new":3,"atl_new":6}
+{"ts":"2026-12-16T13:53:30.180506+00:00","tf":"daily","scanned":1498,"fvb_g":9,"fvb_r":80,"bxt_g":27,"bxt_r":86,"events":441}
+{"ts":"2026-12-16T13:53:50.841126+00:00","tf":"weekly","scanned":1498,"fvb_g":0,"fvb_r":3,"bxt_g":29,"bxt_r":93,"events":140}
+{"ts":"2026-12-16T13:54:07.521241+00:00","tf":"monthly","scanned":1499,"fvb_g":3,"fvb_r":17,"bxt_g":24,"bxt_r":104,"events":32}
+{"ts":"2026-12-16T13:54:29.503800+00:00","tf":"ath_atl","ath":5,"atl":13,"ath_new":0,"atl_new":0}
