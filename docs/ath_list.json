@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-16T22:01:10.510773+00:00",
+  "updated_at": "2026-12-17T02:13:14.166618+00:00",
   "count": 2,
   "list": [
     {
       "sym": "CHT",
       "name": "Chunghwa Telecom Co., Ltd.",
       "mcap": 40.67,
-      "price": 52.38,
+      "price": 52.08,
       "ath": 52.6,
       "atl": 15.11,
-      "pct_to_ath": 0.4,
-      "pct_to_atl": 246.6,
+      "pct_to_ath": 1.0,
+      "pct_to_atl": 244.6,
       "wk52_high": 52.6,
       "wk52_low": 39.28,
       "ath_30d": 10,
@@ -24,11 +24,11 @@
       "sym": "LSCC",
       "name": "Lattice Semiconductor Corporation",
       "mcap": 24.41,
-      "price": 170.5,
+      "price": 157.19,
       "ath": 173.04,
       "atl": 0.81,
-      "pct_to_ath": 1.5,
-      "pct_to_atl": 20884.6,
+      "pct_to_ath": 10.1,
+      "pct_to_atl": 19246.5,
       "wk52_high": 173.04,
       "wk52_low": 71.27,
       "ath_30d": 2,
@@ -3841,7 +3841,5 @@
       "first_seen_at": "2026-12-16T22:01:10.510773+00:00"
     }
   ],
-  "added_this_run": [
-    "LSCC"
-  ]
+  "added_this_run": []
 }
