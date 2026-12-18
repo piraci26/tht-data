@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:11:16.996333+00:00",
+  "updated_at": "2026-12-18T02:19:36.640895+00:00",
   "count": 3,
   "list": [
     {
@@ -24,11 +24,11 @@
       "sym": "ACI",
       "name": "Albertsons Companies, Inc.",
       "mcap": 4.78,
-      "price": 10.17,
+      "price": 10.16,
       "ath": 37.99,
       "atl": 10.0,
-      "pct_to_ath": 273.5,
-      "pct_to_atl": 1.7,
+      "pct_to_ath": 273.9,
+      "pct_to_atl": 1.6,
       "wk52_high": 18.83,
       "wk52_low": 10.0,
       "ath_30d": 0,

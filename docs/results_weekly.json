@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T23:10:31.506673+00:00",
+  "updated_at": "2026-12-18T02:18:30.756876+00:00",
   "timeframe": "weekly",
-  "scan_seconds": 10.19,
+  "scan_seconds": 16.27,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -494,7 +494,7 @@
       "name": "KBR, Inc.",
       "mcap": 4.42,
       "price": 34.87,
-      "basis": 35.8,
+      "basis": 35.79,
       "bxt_today": -4.97,
       "bxt_yest": 0.78,
       "fvb_g": false,
@@ -3994,7 +3994,7 @@
       "name": "KBR, Inc.",
       "mcap": 4.42,
       "price": 34.87,
-      "basis": 35.8,
+      "basis": 35.79,
       "bxt_today": -4.97,
       "bxt_yest": 0.78,
       "fvb_g": false,
@@ -4129,266 +4129,14 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-17T19:49:41.067641+00:00",
-    "fvb_green_added": [
-      {
-        "sym": "TXN",
-        "name": "Texas Instruments Incorporated",
-        "mcap": 250.28,
-        "price": 290.88,
-        "basis": 285.69,
-        "bxt_today": -3.04,
-        "ath": 334.03,
-        "pct_to_ath": 14.8,
-        "wk52_high": 334.03,
-        "wk52_low": 173.44,
-        "ath_30d": 0
-      },
-      {
-        "sym": "NUE",
-        "name": "Nucor Corporation",
-        "mcap": 54.85,
-        "price": 253.73,
-        "basis": 250.36,
-        "bxt_today": -15.27,
-        "ath": 287.7,
-        "pct_to_ath": 13.4,
-        "wk52_high": 287.7,
-        "wk52_low": 155.0,
-        "ath_30d": 0
-      },
-      {
-        "sym": "ZTS",
-        "name": "Zoetis Inc.",
-        "mcap": 31.03,
-        "price": 78.7,
-        "basis": 77.28,
-        "bxt_today": 7.99,
-        "ath": 249.27,
-        "pct_to_ath": 216.7,
-        "wk52_high": 132.49,
-        "wk52_low": 68.77,
-        "ath_30d": 0
-      },
-      {
-        "sym": "BRKR",
-        "name": "Bruker Corporation",
-        "mcap": 8.89,
-        "price": 58.84,
-        "basis": 57.69,
-        "bxt_today": -13.64,
-        "ath": 94.86,
-        "pct_to_ath": 61.2,
-        "wk52_high": 68.98,
-        "wk52_low": 32.37,
-        "ath_30d": 0
-      },
-      {
-        "sym": "TWST",
-        "name": "Twist Bioscience Corporation",
-        "mcap": 8.24,
-        "price": 122.3,
-        "basis": 113.89,
-        "bxt_today": -16.91,
-        "ath": 219.71,
-        "pct_to_ath": 79.6,
-        "wk52_high": 219.71,
-        "wk52_low": 30.61,
-        "ath_30d": 0
-      }
-    ],
+    "compared_to": "2026-12-17T23:10:31.506673+00:00",
+    "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
     "fvb_red_removed": [],
-    "bxt_green_added": [
-      {
-        "sym": "ENPH",
-        "name": "Enphase Energy, Inc.",
-        "mcap": 2.82,
-        "price": 21.55,
-        "basis": 37.62,
-        "bxt_today": 0.67,
-        "ath": 339.92,
-        "pct_to_ath": 1477.4,
-        "wk52_high": 73.74,
-        "wk52_low": 19.08,
-        "ath_30d": 0
-      }
-    ],
-    "bxt_green_removed": [
-      {
-        "sym": "NU",
-        "name": "Nu Holdings Ltd. Ordinary Shares",
-        "mcap": 59.68,
-        "price": 12.73,
-        "basis": 13.44,
-        "bxt_today": 0.78,
-        "ath": 18.98,
-        "pct_to_ath": 49.1,
-        "wk52_high": 18.98,
-        "wk52_low": 11.2,
-        "ath_30d": 0
-      },
-      {
-        "sym": "CZR",
-        "name": "Caesars Entertainment, Inc.",
-        "mcap": 6.01,
-        "price": 29.55,
-        "basis": 29.41,
-        "bxt_today": 0.44,
-        "ath": 119.81,
-        "pct_to_ath": 305.4,
-        "wk52_high": 30.88,
-        "wk52_low": 17.86,
-        "ath_30d": 0
-      }
-    ],
-    "bxt_red_added": [
-      {
-        "sym": "MSCI",
-        "name": "MSCI Inc.",
-        "mcap": 45.15,
-        "price": 630.51,
-        "basis": 594.43,
-        "bxt_today": -0.72,
-        "ath": 681.04,
-        "pct_to_ath": 8.0,
-        "wk52_high": 681.04,
-        "wk52_low": 501.08,
-        "ath_30d": 1
-      },
-      {
-        "sym": "STZ",
-        "name": "Constellation Brands, Inc.",
-        "mcap": 23.31,
-        "price": 135.74,
-        "basis": 135.56,
-        "bxt_today": -0.8,
-        "ath": 274.87,
-        "pct_to_ath": 102.5,
-        "wk52_high": 168.6,
-        "wk52_low": 110.6,
-        "ath_30d": 0
-      },
-      {
-        "sym": "ASR",
-        "name": "Grupo Aeroportuario del Sureste, S.A. de C.V.",
-        "mcap": 7.59,
-        "price": 249.01,
-        "basis": 269.8,
-        "bxt_today": -0.1,
-        "ath": 381.52,
-        "pct_to_ath": 53.2,
-        "wk52_high": 381.52,
-        "wk52_low": 226.19,
-        "ath_30d": 0
-      }
-    ],
-    "bxt_red_removed": [
-      {
-        "sym": "EXR",
-        "name": "Extra Space Storage Inc",
-        "mcap": 32.42,
-        "price": 154.57,
-        "basis": 146.87,
-        "bxt_today": -0.17,
-        "ath": 228.84,
-        "pct_to_ath": 48.0,
-        "wk52_high": 163.74,
-        "wk52_low": 127.65,
-        "ath_30d": 0
-      },
-      {
-        "sym": "DRI",
-        "name": "Darden Restaurants, Inc.",
-        "mcap": 25.92,
-        "price": 230.86,
-        "basis": 213.99,
-        "bxt_today": -0.48,
-        "ath": 246.83,
-        "pct_to_ath": 6.9,
-        "wk52_high": 246.83,
-        "wk52_low": 183.34,
-        "ath_30d": 10
-      },
-      {
-        "sym": "VICI",
-        "name": "VICI Properties Inc.",
-        "mcap": 25.67,
-        "price": 23.51,
-        "basis": 25.6,
-        "bxt_today": -0.15,
-        "ath": 35.69,
-        "pct_to_ath": 51.8,
-        "wk52_high": 30.49,
-        "wk52_low": 22.42,
-        "ath_30d": 0
-      },
-      {
-        "sym": "CMS",
-        "name": "CMS Energy Corporation",
-        "mcap": 21.27,
-        "price": 68.37,
-        "basis": 70.6,
-        "bxt_today": -0.34,
-        "ath": 80.36,
-        "pct_to_ath": 17.5,
-        "wk52_high": 80.36,
-        "wk52_low": 62.29,
-        "ath_30d": 0
-      },
-      {
-        "sym": "ZBH",
-        "name": "Zimmer Biomet Holdings, Inc.",
-        "mcap": 19.74,
-        "price": 103.07,
-        "basis": 95.23,
-        "bxt_today": -2.4,
-        "ath": 175.11,
-        "pct_to_ath": 69.9,
-        "wk52_high": 112.55,
-        "wk52_low": 79.12,
-        "ath_30d": 0
-      },
-      {
-        "sym": "BTSG",
-        "name": "BrightSpring Health Services, Inc.",
-        "mcap": 13.44,
-        "price": 67.28,
-        "basis": 63.61,
-        "bxt_today": -0.09,
-        "ath": 73.75,
-        "pct_to_ath": 9.6,
-        "wk52_high": 73.75,
-        "wk52_low": 35.01,
-        "ath_30d": 0
-      },
-      {
-        "sym": "BRX",
-        "name": "Brixmor Property Group Inc.",
-        "mcap": 9.0,
-        "price": 29.31,
-        "basis": 30.0,
-        "bxt_today": -1.72,
-        "ath": 32.86,
-        "pct_to_ath": 12.1,
-        "wk52_high": 32.86,
-        "wk52_low": 25.4,
-        "ath_30d": 0
-      },
-      {
-        "sym": "ZWS",
-        "name": "Zurn Elkay Water Solutions Corporation",
-        "mcap": 7.46,
-        "price": 44.8,
-        "basis": 47.6,
-        "bxt_today": -0.63,
-        "ath": 55.0,
-        "pct_to_ath": 22.8,
-        "wk52_high": 55.0,
-        "wk52_low": 42.89,
-        "ath_30d": 0
-      }
-    ]
+    "bxt_green_added": [],
+    "bxt_green_removed": [],
+    "bxt_red_added": [],
+    "bxt_red_removed": []
   }
 }
