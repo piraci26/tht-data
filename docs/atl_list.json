@@ -1,25 +1,7 @@
 {
-  "updated_at": "2026-12-18T08:30:32.632741+00:00",
-  "count": 2,
+  "updated_at": "2026-12-18T15:17:30.957789+00:00",
+  "count": 1,
   "list": [
-    {
-      "sym": "ACI",
-      "name": "Albertsons Companies, Inc.",
-      "mcap": 4.78,
-      "price": 10.17,
-      "ath": 37.99,
-      "atl": 10.0,
-      "pct_to_ath": 273.5,
-      "pct_to_atl": 1.7,
-      "wk52_high": 18.83,
-      "wk52_low": 10.0,
-      "ath_30d": 0,
-      "atl_30d": 3,
-      "last_high": 10.24,
-      "last_low": 10.0,
-      "made_ath_today": false,
-      "made_atl_today": true
-    },
     {
       "sym": "TCBI",
       "name": "Texas Capital Bancshares, Inc.",
