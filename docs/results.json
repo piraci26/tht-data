@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T15:27:54.004756+00:00",
+  "updated_at": "2026-12-20T19:31:06.198878+00:00",
   "timeframe": "daily",
-  "scan_seconds": 15.47,
+  "scan_seconds": 9.84,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -4149,29 +4149,6 @@
       "atl_30d": 0
     },
     {
-      "sym": "BXP",
-      "name": "BXP, Inc.",
-      "mcap": 10.1,
-      "price": 62.75,
-      "basis": 63.22,
-      "bxt_today": 1.34,
-      "bxt_yest": -7.85,
-      "fvb_g": false,
-      "fvb_r": false,
-      "bxt_g": true,
-      "bxt_r": false,
-      "fvb_streak": null,
-      "bxt_streak": 10,
-      "ath": 147.83,
-      "atl": 23.44,
-      "pct_to_ath": 135.6,
-      "pct_to_atl": 167.7,
-      "wk52_high": 74.94,
-      "wk52_low": 49.72,
-      "ath_30d": 0,
-      "atl_30d": 0
-    },
-    {
       "sym": "FRO",
       "name": "Frontline Plc Ordinary Shares",
       "mcap": 10.09,
@@ -4191,6 +4168,29 @@
       "pct_to_atl": 1157.8,
       "wk52_high": 59.75,
       "wk52_low": 20.47,
+      "ath_30d": 0,
+      "atl_30d": 0
+    },
+    {
+      "sym": "BXP",
+      "name": "BXP, Inc.",
+      "mcap": 10.02,
+      "price": 62.75,
+      "basis": 63.22,
+      "bxt_today": 1.34,
+      "bxt_yest": -7.85,
+      "fvb_g": false,
+      "fvb_r": false,
+      "bxt_g": true,
+      "bxt_r": false,
+      "fvb_streak": null,
+      "bxt_streak": 10,
+      "ath": 147.83,
+      "atl": 23.44,
+      "pct_to_ath": 135.6,
+      "pct_to_atl": 167.7,
+      "wk52_high": 74.94,
+      "wk52_low": 49.72,
       "ath_30d": 0,
       "atl_30d": 0
     },
@@ -6682,7 +6682,7 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-20T09:46:41.201888+00:00",
+    "compared_to": "2026-12-20T15:27:54.004756+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
