@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T01:36:07.717876+00:00",
+  "updated_at": "2026-12-21T07:52:16.178980+00:00",
   "timeframe": "daily",
-  "scan_seconds": 9.85,
+  "scan_seconds": 17.85,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -3528,29 +3528,6 @@
       "atl_30d": 0
     },
     {
-      "sym": "SYF",
-      "name": "Synchrony Financial",
-      "mcap": 19.48,
-      "price": 62.54,
-      "basis": 68.35,
-      "bxt_today": 5.33,
-      "bxt_yest": -15.14,
-      "fvb_g": false,
-      "fvb_r": false,
-      "bxt_g": true,
-      "bxt_r": false,
-      "fvb_streak": null,
-      "bxt_streak": 13,
-      "ath": 88.77,
-      "atl": 12.15,
-      "pct_to_ath": 41.9,
-      "pct_to_atl": 414.7,
-      "wk52_high": 88.77,
-      "wk52_low": 58.81,
-      "ath_30d": 0,
-      "atl_30d": 0
-    },
-    {
       "sym": "LPLA",
       "name": "LPL Financial Holdings Inc.",
       "mcap": 19.48,
@@ -3570,6 +3547,29 @@
       "pct_to_atl": 1526.3,
       "wk52_high": 400.16,
       "wk52_low": 232.71,
+      "ath_30d": 0,
+      "atl_30d": 0
+    },
+    {
+      "sym": "SYF",
+      "name": "Synchrony Financial",
+      "mcap": 19.48,
+      "price": 62.54,
+      "basis": 68.35,
+      "bxt_today": 5.33,
+      "bxt_yest": -15.14,
+      "fvb_g": false,
+      "fvb_r": false,
+      "bxt_g": true,
+      "bxt_r": false,
+      "fvb_streak": null,
+      "bxt_streak": 13,
+      "ath": 88.77,
+      "atl": 12.15,
+      "pct_to_ath": 41.9,
+      "pct_to_atl": 414.7,
+      "wk52_high": 88.77,
+      "wk52_low": 58.81,
       "ath_30d": 0,
       "atl_30d": 0
     },
@@ -6682,7 +6682,7 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-20T22:44:24.130916+00:00",
+    "compared_to": "2026-12-21T01:36:07.717876+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
