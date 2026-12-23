@@ -1,22 +1,40 @@
 {
-  "updated_at": "2026-12-23T10:45:49.076104+00:00",
-  "count": 2,
+  "updated_at": "2026-12-23T17:38:36.336146+00:00",
+  "count": 3,
   "list": [
     {
       "sym": "FIG",
       "name": "Figma, Inc.",
-      "mcap": 7.62,
-      "price": 14.47,
+      "mcap": 7.47,
+      "price": 13.94,
       "ath": 142.92,
-      "atl": 14.0,
-      "pct_to_ath": 887.7,
-      "pct_to_atl": 3.4,
+      "atl": 13.85,
+      "pct_to_ath": 924.9,
+      "pct_to_atl": 0.6,
       "wk52_high": 40.18,
-      "wk52_low": 14.0,
+      "wk52_low": 13.85,
       "ath_30d": 0,
       "atl_30d": 8,
-      "last_high": 14.35,
-      "last_low": 14.0,
+      "last_high": 14.22,
+      "last_low": 13.85,
+      "made_ath_today": false,
+      "made_atl_today": true
+    },
+    {
+      "sym": "PATH",
+      "name": "UiPath, Inc.",
+      "mcap": 4.68,
+      "price": 8.88,
+      "ath": 90.0,
+      "atl": 8.83,
+      "pct_to_ath": 913.5,
+      "pct_to_atl": 0.6,
+      "wk52_high": 18.83,
+      "wk52_low": 8.83,
+      "ath_30d": 0,
+      "atl_30d": 4,
+      "last_high": 9.06,
+      "last_low": 8.83,
       "made_ath_today": false,
       "made_atl_today": true
     },
@@ -1012,25 +1030,6 @@
       "first_seen_at": "2026-12-16T02:55:42.013627+00:00"
     },
     {
-      "sym": "PATH",
-      "name": "UiPath, Inc.",
-      "mcap": 6.42,
-      "price": 9.2,
-      "ath": 90.0,
-      "atl": 8.94,
-      "pct_to_ath": 878.3,
-      "pct_to_atl": 2.9,
-      "wk52_high": 18.83,
-      "wk52_low": 8.94,
-      "ath_30d": 0,
-      "atl_30d": 2,
-      "last_high": 9.32,
-      "last_low": 8.94,
-      "made_ath_today": false,
-      "made_atl_today": true,
-      "first_seen_at": "2026-12-16T02:55:42.013627+00:00"
-    },
-    {
       "sym": "YSS",
       "name": "York Space Systems Inc.",
       "mcap": 0.48,
@@ -1143,7 +1142,28 @@
       "made_ath_today": false,
       "made_atl_today": true,
       "first_seen_at": "2026-12-22T18:22:53.064782+00:00"
+    },
+    {
+      "sym": "PATH",
+      "name": "UiPath, Inc.",
+      "mcap": 4.68,
+      "price": 8.88,
+      "ath": 90.0,
+      "atl": 8.83,
+      "pct_to_ath": 913.5,
+      "pct_to_atl": 0.6,
+      "wk52_high": 18.83,
+      "wk52_low": 8.83,
+      "ath_30d": 0,
+      "atl_30d": 4,
+      "last_high": 9.06,
+      "last_low": 8.83,
+      "made_ath_today": false,
+      "made_atl_today": true,
+      "first_seen_at": "2026-12-23T17:38:36.336146+00:00"
     }
   ],
-  "added_this_run": []
+  "added_this_run": [
+    "PATH"
+  ]
 }
