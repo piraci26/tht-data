@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-23T17:38:36.336146+00:00",
+  "updated_at": "2026-12-23T22:13:40.673546+00:00",
   "count": 3,
   "list": [
     {
       "sym": "FIG",
       "name": "Figma, Inc.",
       "mcap": 7.47,
-      "price": 13.94,
+      "price": 14.11,
       "ath": 142.92,
       "atl": 13.85,
-      "pct_to_ath": 924.9,
-      "pct_to_atl": 0.6,
+      "pct_to_ath": 912.9,
+      "pct_to_atl": 1.8,
       "wk52_high": 40.18,
       "wk52_low": 13.85,
       "ath_30d": 0,
@@ -24,11 +24,11 @@
       "sym": "PATH",
       "name": "UiPath, Inc.",
       "mcap": 4.68,
-      "price": 8.88,
+      "price": 8.99,
       "ath": 90.0,
       "atl": 8.83,
-      "pct_to_ath": 913.5,
-      "pct_to_atl": 0.6,
+      "pct_to_ath": 901.1,
+      "pct_to_atl": 1.8,
       "wk52_high": 18.83,
       "wk52_low": 8.83,
       "ath_30d": 0,
@@ -1163,7 +1163,5 @@
       "first_seen_at": "2026-12-23T17:38:36.336146+00:00"
     }
   ],
-  "added_this_run": [
-    "PATH"
-  ]
+  "added_this_run": []
 }
