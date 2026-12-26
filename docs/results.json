@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T20:55:05.381479+00:00",
+  "updated_at": "2026-12-26T00:52:04.090779+00:00",
   "timeframe": "daily",
-  "scan_seconds": 29.46,
-  "scanned_count": 1497,
+  "scan_seconds": 10.04,
+  "scanned_count": 1498,
   "fvb_green": [
     {
       "sym": "ABBV",
@@ -1214,12 +1214,12 @@
       "bxt_r": false,
       "fvb_streak": 10,
       "bxt_streak": null,
-      "ath": null,
-      "atl": null,
-      "pct_to_ath": null,
-      "pct_to_atl": null,
-      "wk52_high": null,
-      "wk52_low": null,
+      "ath": 436.5,
+      "atl": 27.84,
+      "pct_to_ath": 51.0,
+      "pct_to_atl": 938.2,
+      "wk52_high": 355.48,
+      "wk52_low": 248.58,
       "ath_30d": 0,
       "atl_30d": 0
     },
@@ -5072,7 +5072,7 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-25T15:43:25.868593+00:00",
+    "compared_to": "2026-12-25T20:55:05.381479+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
