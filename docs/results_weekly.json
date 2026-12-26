@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T06:52:29.676145+00:00",
+  "updated_at": "2026-12-26T13:53:41.772712+00:00",
   "timeframe": "weekly",
-  "scan_seconds": 8.23,
+  "scan_seconds": 8.62,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -2496,7 +2496,7 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-26T00:52:28.623471+00:00",
+    "compared_to": "2026-12-26T06:52:29.676145+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
