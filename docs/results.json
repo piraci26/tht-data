@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T13:53:21.463614+00:00",
+  "updated_at": "2026-12-26T18:34:23.654131+00:00",
   "timeframe": "daily",
-  "scan_seconds": 9.68,
+  "scan_seconds": 9.71,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -2493,29 +2493,6 @@
       "atl_30d": 0
     },
     {
-      "sym": "YUMC",
-      "name": "Yum China Holdings, Inc.",
-      "mcap": 17.63,
-      "price": 52.87,
-      "basis": 51.49,
-      "bxt_today": 3.64,
-      "bxt_yest": -5.47,
-      "fvb_g": false,
-      "fvb_r": false,
-      "bxt_g": true,
-      "bxt_r": false,
-      "fvb_streak": null,
-      "bxt_streak": 18,
-      "ath": 69.67,
-      "atl": 24.0,
-      "pct_to_ath": 31.8,
-      "pct_to_atl": 120.3,
-      "wk52_high": 58.39,
-      "wk52_low": 39.72,
-      "ath_30d": 0,
-      "atl_30d": 0
-    },
-    {
       "sym": "GFL",
       "name": "GFL Environmental Inc. Subordinate voting shares, no par value",
       "mcap": 17.57,
@@ -2535,6 +2512,29 @@
       "pct_to_atl": 233.4,
       "wk52_high": 46.6,
       "wk52_low": 33.33,
+      "ath_30d": 0,
+      "atl_30d": 0
+    },
+    {
+      "sym": "YUMC",
+      "name": "Yum China Holdings, Inc.",
+      "mcap": 17.53,
+      "price": 52.87,
+      "basis": 51.49,
+      "bxt_today": 3.64,
+      "bxt_yest": -5.47,
+      "fvb_g": false,
+      "fvb_r": false,
+      "bxt_g": true,
+      "bxt_r": false,
+      "fvb_streak": null,
+      "bxt_streak": 18,
+      "ath": 69.67,
+      "atl": 24.0,
+      "pct_to_ath": 31.8,
+      "pct_to_atl": 120.3,
+      "wk52_high": 58.39,
+      "wk52_low": 39.72,
       "ath_30d": 0,
       "atl_30d": 0
     },
@@ -5072,7 +5072,7 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-26T06:52:06.283937+00:00",
+    "compared_to": "2026-12-26T13:53:21.463614+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
