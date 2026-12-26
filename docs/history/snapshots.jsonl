@@ -8986,3 +8986,7 @@
 {"ts":"2026-12-26T00:52:28.623471+00:00","tf":"weekly","scanned":1498,"fvb_g":1,"fvb_r":1,"bxt_g":78,"bxt_r":28,"events":0}
 {"ts":"2026-12-26T00:52:48.268264+00:00","tf":"monthly","scanned":1499,"fvb_g":1,"fvb_r":3,"bxt_g":36,"bxt_r":79,"events":0}
 {"ts":"2026-12-26T00:53:11.488308+00:00","tf":"ath_atl","ath":26,"atl":1,"ath_new":0,"atl_new":0}
+{"ts":"2026-12-26T06:52:06.283937+00:00","tf":"daily","scanned":1498,"fvb_g":57,"fvb_r":5,"bxt_g":128,"bxt_r":30,"events":0}
+{"ts":"2026-12-26T06:52:29.676145+00:00","tf":"weekly","scanned":1498,"fvb_g":1,"fvb_r":1,"bxt_g":78,"bxt_r":28,"events":0}
+{"ts":"2026-12-26T06:52:48.757705+00:00","tf":"monthly","scanned":1499,"fvb_g":1,"fvb_r":3,"bxt_g":36,"bxt_r":79,"events":0}
+{"ts":"2026-12-26T06:53:11.606701+00:00","tf":"ath_atl","ath":26,"atl":1,"ath_new":0,"atl_new":0}
