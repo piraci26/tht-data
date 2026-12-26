@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T18:34:42.966445+00:00",
+  "updated_at": "2026-12-26T22:23:52.077582+00:00",
   "timeframe": "weekly",
-  "scan_seconds": 8.14,
+  "scan_seconds": 15.28,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -400,29 +400,6 @@
       "atl_30d": 0
     },
     {
-      "sym": "HOOD",
-      "name": "Robinhood Markets, Inc.",
-      "mcap": 69.01,
-      "price": 76.64,
-      "basis": 93.88,
-      "bxt_today": 5.18,
-      "bxt_yest": -5.16,
-      "fvb_g": false,
-      "fvb_r": false,
-      "bxt_g": true,
-      "bxt_r": false,
-      "fvb_streak": null,
-      "bxt_streak": 12,
-      "ath": 153.86,
-      "atl": 6.81,
-      "pct_to_ath": 100.8,
-      "pct_to_atl": 1025.4,
-      "wk52_high": 126.74,
-      "wk52_low": 61.26,
-      "ath_30d": 0,
-      "atl_30d": 0
-    },
-    {
       "sym": "AEP",
       "name": "American Electric Power Company, Inc.",
       "mcap": 69.01,
@@ -442,6 +419,29 @@
       "pct_to_atl": 739.3,
       "wk52_high": 140.58,
       "wk52_low": 112.54,
+      "ath_30d": 0,
+      "atl_30d": 0
+    },
+    {
+      "sym": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "mcap": 69.01,
+      "price": 76.64,
+      "basis": 93.88,
+      "bxt_today": 5.18,
+      "bxt_yest": -5.16,
+      "fvb_g": false,
+      "fvb_r": false,
+      "bxt_g": true,
+      "bxt_r": false,
+      "fvb_streak": null,
+      "bxt_streak": 12,
+      "ath": 153.86,
+      "atl": 6.81,
+      "pct_to_ath": 100.8,
+      "pct_to_atl": 1025.4,
+      "wk52_high": 126.74,
+      "wk52_low": 61.26,
       "ath_30d": 0,
       "atl_30d": 0
     },
@@ -2496,7 +2496,7 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-26T13:53:41.772712+00:00",
+    "compared_to": "2026-12-26T18:34:42.966445+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
