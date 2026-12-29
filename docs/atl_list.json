@@ -1,25 +1,7 @@
 {
-  "updated_at": "2026-12-29T11:39:33.748097+00:00",
-  "count": 2,
+  "updated_at": "2026-12-29T19:09:29.896360+00:00",
+  "count": 1,
   "list": [
-    {
-      "sym": "FIG",
-      "name": "Figma, Inc.",
-      "mcap": 7.57,
-      "price": 14.16,
-      "ath": 142.92,
-      "atl": 13.63,
-      "pct_to_ath": 909.3,
-      "pct_to_atl": 3.9,
-      "wk52_high": 39.37,
-      "wk52_low": 13.63,
-      "ath_30d": 0,
-      "atl_30d": 10,
-      "last_high": 14.2,
-      "last_low": 13.63,
-      "made_ath_today": false,
-      "made_atl_today": true
-    },
     {
       "sym": "TCBI",
       "name": "Texas Capital Bancshares, Inc.",
