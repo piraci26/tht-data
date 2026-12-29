@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T03:36:58.168152+00:00",
+  "updated_at": "2026-12-29T11:38:22.068024+00:00",
   "timeframe": "weekly",
-  "scan_seconds": 9.55,
+  "scan_seconds": 17.53,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -2864,69 +2864,14 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-28T21:01:46.686580+00:00",
-    "fvb_green_added": [
-      {
-        "sym": "HAFN",
-        "name": "Hafnia Limited Common Shares",
-        "mcap": 4.65,
-        "price": 8.91,
-        "basis": 8.62,
-        "bxt_today": -34.81,
-        "ath": 11.11,
-        "pct_to_ath": 24.7,
-        "wk52_high": 11.11,
-        "wk52_low": 5.17,
-        "ath_30d": 0
-      }
-    ],
+    "compared_to": "2026-12-29T03:36:58.168152+00:00",
+    "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
     "fvb_red_removed": [],
-    "bxt_green_added": [
-      {
-        "sym": "CCZ",
-        "name": "Comcast Holdings ZONES",
-        "mcap": 60,
-        "price": 62.99,
-        "basis": 64.17,
-        "bxt_today": 7.26,
-        "ath": 73.0,
-        "pct_to_ath": 15.9,
-        "wk52_high": 66.5,
-        "wk52_low": 55.1,
-        "ath_30d": 0
-      }
-    ],
+    "bxt_green_added": [],
     "bxt_green_removed": [],
     "bxt_red_added": [],
-    "bxt_red_removed": [
-      {
-        "sym": "BMI",
-        "name": "Badger Meter, Inc.",
-        "mcap": 4.56,
-        "price": 159.28,
-        "basis": 140.75,
-        "bxt_today": -0.17,
-        "ath": 256.08,
-        "pct_to_ath": 60.8,
-        "wk52_high": 183.28,
-        "wk52_low": 112.09,
-        "ath_30d": 0
-      },
-      {
-        "sym": "SKE",
-        "name": "Skeena Resources Limited Common Shares",
-        "mcap": 3.52,
-        "price": 28.64,
-        "basis": 29.46,
-        "bxt_today": -0.08,
-        "ath": 182.0,
-        "pct_to_ath": 535.5,
-        "wk52_high": 38.77,
-        "wk52_low": 22.6,
-        "ath_30d": 0
-      }
-    ]
+    "bxt_red_removed": []
   }
 }

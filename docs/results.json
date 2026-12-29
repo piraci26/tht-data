@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T03:36:33.268173+00:00",
+  "updated_at": "2026-12-29T11:37:51.575683+00:00",
   "timeframe": "daily",
-  "scan_seconds": 9.8,
+  "scan_seconds": 17.97,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -3209,56 +3209,14 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-28T21:01:14.097923+00:00",
-    "fvb_green_added": [
-      {
-        "sym": "BALL",
-        "name": "Ball Corporation",
-        "mcap": 17.02,
-        "price": 65.3,
-        "basis": 64.93,
-        "bxt_today": 27.13,
-        "ath": 102.76,
-        "pct_to_ath": 57.4,
-        "wk52_high": 69.58,
-        "wk52_low": 51.96,
-        "ath_30d": 0
-      }
-    ],
+    "compared_to": "2026-12-29T03:36:33.268173+00:00",
+    "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
     "fvb_red_removed": [],
-    "bxt_green_added": [
-      {
-        "sym": "PHM",
-        "name": "PulteGroup, Inc.",
-        "mcap": 20.92,
-        "price": 113.81,
-        "basis": 123.8,
-        "bxt_today": 0.1,
-        "ath": 149.47,
-        "pct_to_ath": 31.3,
-        "wk52_high": 144.5,
-        "wk52_low": 107.16,
-        "ath_30d": 0
-      }
-    ],
+    "bxt_green_added": [],
     "bxt_green_removed": [],
-    "bxt_red_added": [
-      {
-        "sym": "JAN",
-        "name": "Janus Living, Inc.-1",
-        "mcap": 9.5,
-        "price": 36.5,
-        "basis": 34.11,
-        "bxt_today": -0.36,
-        "ath": 36.98,
-        "pct_to_ath": 1.3,
-        "wk52_high": 36.98,
-        "wk52_low": 22.76,
-        "ath_30d": 12
-      }
-    ],
+    "bxt_red_added": [],
     "bxt_red_removed": []
   }
 }
