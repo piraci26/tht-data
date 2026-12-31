@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:47:10.403516+00:00",
+  "updated_at": "2026-12-31T08:40:37.890145+00:00",
   "count": 2,
   "list": [
     {
@@ -24,11 +24,11 @@
       "sym": "QS",
       "name": "QuantumScape Corporation",
       "mcap": 1.62,
-      "price": 2.59,
+      "price": 2.53,
       "ath": 132.73,
       "atl": 2.47,
-      "pct_to_ath": 5024.7,
-      "pct_to_atl": 4.6,
+      "pct_to_ath": 5146.2,
+      "pct_to_atl": 2.2,
       "wk52_high": 11.93,
       "wk52_low": 2.47,
       "ath_30d": 0,
