@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T02:56:13.770509+00:00",
+  "updated_at": "2027-01-01T10:44:33.488506+00:00",
   "timeframe": "daily",
-  "scan_seconds": 11.08,
+  "scan_seconds": 26.95,
   "scanned_count": 1498,
   "fvb_green": [
     {
@@ -8108,42 +8108,14 @@
     }
   ],
   "changes": {
-    "compared_to": "2026-12-31T22:20:11.409215+00:00",
-    "fvb_green_added": [
-      {
-        "sym": "BG",
-        "name": "Bunge Limited Common Shares",
-        "mcap": 17.46,
-        "price": 91.16,
-        "basis": 90.27,
-        "bxt_today": 45.16,
-        "ath": 135.0,
-        "pct_to_ath": 48.1,
-        "wk52_high": 134.87,
-        "wk52_low": 83.6,
-        "ath_30d": 0
-      }
-    ],
+    "compared_to": "2027-01-01T02:56:13.770509+00:00",
+    "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
     "fvb_red_removed": [],
     "bxt_green_added": [],
     "bxt_green_removed": [],
-    "bxt_red_added": [
-      {
-        "sym": "MSGS",
-        "name": "Madison Square Garden Sports Corp. (New)",
-        "mcap": 9.26,
-        "price": 328.07,
-        "basis": 322.31,
-        "bxt_today": -7.66,
-        "ath": 340.94,
-        "pct_to_ath": 3.9,
-        "wk52_high": 340.94,
-        "wk52_low": 280.0,
-        "ath_30d": 4
-      }
-    ],
+    "bxt_red_added": [],
     "bxt_red_removed": []
   }
 }
