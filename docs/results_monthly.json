@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T00:06:42.445216+00:00",
+  "updated_at": "2027-01-02T05:58:15.387695+00:00",
   "timeframe": "monthly",
-  "scan_seconds": 9.51,
+  "scan_seconds": 14.72,
   "scanned_count": 1499,
   "fvb_green": [
     {
@@ -5187,7 +5187,7 @@
     }
   ],
   "changes": {
-    "compared_to": "2027-01-01T18:35:55.865486+00:00",
+    "compared_to": "2027-01-02T00:06:42.445216+00:00",
     "fvb_green_added": [],
     "fvb_green_removed": [],
     "fvb_red_added": [],
